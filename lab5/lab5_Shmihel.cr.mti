@@ -1,0 +1,15 @@
+C:/altera/13.0sp1/modelsim_ase/win32aloem/Shmihel_code.v {1 {vlog -work work C:/altera/13.0sp1/modelsim_ase/win32aloem/Shmihel_code.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module demux_1_to_8_4bit
+
+Top level modules:
+	demux_1_to_8_4bit
+
+} {} {}} C:/altera/13.0sp1/modelsim_ase/win32aloem/Shmihel_testbench.v {1 {vlog -work work C:/altera/13.0sp1/modelsim_ase/win32aloem/Shmihel_testbench.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module tb_demux_1_to_8_4bit
+
+Top level modules:
+	tb_demux_1_to_8_4bit
+
+} {} {}}
